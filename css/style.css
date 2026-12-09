@@ -632,6 +632,20 @@ body {
     text-align: center;
 }
 
+.form-panel .form-feedback {
+    margin-bottom: 12px;
+    color: #b42318;
+    text-align: center;
+}
+
+.form-panel .form-feedback:empty {
+    display: none;
+}
+
+.form-panel .form-feedback.is-success {
+    color: #16803c;
+}
+
 .form-panel form {
     display: grid;
     gap: 10px;

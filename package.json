@@ -1,0 +1,13 @@
+{
+  "name": "smartfeedback",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interfaz de SmartFeedback con servicios de registro e inicio de sesión",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
